@@ -4,7 +4,7 @@ variable "REGISTRY" {
 
 # renovate: datasource=github-releases depName=TheDuffman85/crowdsec-web-ui
 variable "CROWDSECWEBUI_VERSION" {
-  default = "2026.12.1"
+  default = "2026.12.2"
 }
 
 # renovate: datasource=github-releases depName=M-S-Software-Engineering-AG/container-healthcheck
